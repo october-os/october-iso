@@ -3,4 +3,3 @@
 ## Apps
 
 - octoberctl-bin
-- python-pywal16
