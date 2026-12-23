@@ -45,6 +45,7 @@ This file contains a list of all the base packages that will be present in all i
 - feh
 - blueman
 - pavucontrol
+- firefox
 
 ### File manager
 
@@ -53,19 +54,10 @@ This file contains a list of all the base packages that will be present in all i
 ## Desktop
 
 - hyprland
-- hyprlock
-- hyprshot
-- awww
-- quickshell
 - xdg-desktop-portal-hyprland
+- noctalia
 - greetd
 - greetd-tuigreet
-- swayosd
-- nwg-displays
-- upower
-// needed for quickshell
-- qt6-5compat
-- wofi
 
 ## Fonts
 
